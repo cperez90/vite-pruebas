@@ -5,33 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="87f4a5f1-acf1-485a-8aec-cf417070f2d3" name="Changes" comment="inicio de vite con npm Nodejs">
-      <change afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/programa.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/comprimit/pexels-iulian-sandu-294198313-27789090.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/comprimit/pexels-vinnyanugraha-33368124.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello-world/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello-world/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello-world/eslint.config.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello-world/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello-world/package-lock.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello-world/package.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello-world/public/vite.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello-world/src/App.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello-world/src/App.jsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello-world/src/assets/react.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello-world/src/index.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello-world/src/main.jsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello-world/src/prova.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello-world/vite.config.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/pexels-iulian-sandu-294198313-27789090.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/pexels-vinnyanugraha-33368124.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/prova.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hello-world/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/hello-world/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hello-world/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/hello-world/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hello-world/src/prova.scss" beforeDir="false" afterPath="$PROJECT_DIR$/hello-world/src/prova.scss" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -86,8 +63,8 @@
       <window_info id="Bookmarks" side_tool="true" />
       <window_info id="Merge Requests" />
       <window_info id="Backup and Sync History" />
-      <window_info content_ui="combo" id="Project" order="0" weight="0.16119792" />
-      <window_info active="true" id="Commit" order="1" visible="true" weight="0.16119792" />
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.16119792" />
+      <window_info id="Commit" order="1" weight="0.16119792" />
       <window_info id="Structure" order="2" side_tool="true" weight="0.25" />
       <window_info id="Pull Requests" order="3" weight="0.16119792" />
       <window_info anchor="bottom" id="Database Changes" />
@@ -130,7 +107,7 @@
       <workItem from="1759304922994" duration="4107000" />
       <workItem from="1759309409369" duration="1087000" />
       <workItem from="1759472430097" duration="3015000" />
-      <workItem from="1759475484215" duration="2351000" />
+      <workItem from="1759475484215" duration="3637000" />
     </task>
     <task id="LOCAL-00001" summary="ejemplos clase cliente">
       <option name="closed" value="true" />
@@ -148,7 +125,15 @@
       <option name="project" value="LOCAL" />
       <updated>1759477834937</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="inicio de vite con npm Nodejs">
+      <option name="closed" value="true" />
+      <created>1759477842386</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1759477842386</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
