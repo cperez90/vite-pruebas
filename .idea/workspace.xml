@@ -4,14 +4,42 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="87f4a5f1-acf1-485a-8aec-cf417070f2d3" name="Changes" comment="ejemplos clase cliente" />
+    <list default="true" id="87f4a5f1-acf1-485a-8aec-cf417070f2d3" name="Changes" comment="inicio de vite con npm Nodejs">
+      <change afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/programa.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/comprimit/pexels-iulian-sandu-294198313-27789090.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/comprimit/pexels-vinnyanugraha-33368124.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello-world/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello-world/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello-world/eslint.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello-world/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello-world/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello-world/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello-world/public/vite.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello-world/src/App.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello-world/src/App.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello-world/src/assets/react.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello-world/src/index.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello-world/src/main.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello-world/src/prova.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello-world/vite.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/pexels-iulian-sandu-294198313-27789090.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/pexels-vinnyanugraha-33368124.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/prova.js" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../ejemplos_cliente" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -19,12 +47,12 @@
     &quot;assignee&quot;: &quot;cperez90&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/cperez90/ejemplos-cliente.git&quot;,
-    &quot;accountId&quot;: &quot;3e61dbba-9f84-4a8a-8cc9-b2bc09cc0253&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/cperez90/vite-pruebas.git",
+    "accountId": "3e61dbba-9f84-4a8a-8cc9-b2bc09cc0253"
   }
-}</component>
+}]]></component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/hello-world/index.html" root0="SKIP_INSPECTION" />
     <setting file="file://$PROJECT_DIR$/hello-world/package.json" root0="SKIP_INSPECTION" />
@@ -37,29 +65,29 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/riku/docker-daw/nodejs/ejemplos_cliente&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "/home/riku/docker-daw/nodejs/diseno/programa",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RdControllerToolWindowsLayoutState" isNewUi="true">
     <layout>
       <window_info id="Bookmarks" side_tool="true" />
       <window_info id="Merge Requests" />
       <window_info id="Backup and Sync History" />
-      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.16119792" />
-      <window_info id="Commit" order="1" weight="0.16119792" />
+      <window_info content_ui="combo" id="Project" order="0" weight="0.16119792" />
+      <window_info active="true" id="Commit" order="1" visible="true" weight="0.16119792" />
       <window_info id="Structure" order="2" side_tool="true" weight="0.25" />
       <window_info id="Pull Requests" order="3" weight="0.16119792" />
       <window_info anchor="bottom" id="Database Changes" />
@@ -102,7 +130,7 @@
       <workItem from="1759304922994" duration="4107000" />
       <workItem from="1759309409369" duration="1087000" />
       <workItem from="1759472430097" duration="3015000" />
-      <workItem from="1759475484215" duration="1971000" />
+      <workItem from="1759475484215" duration="2351000" />
     </task>
     <task id="LOCAL-00001" summary="ejemplos clase cliente">
       <option name="closed" value="true" />
@@ -112,7 +140,15 @@
       <option name="project" value="LOCAL" />
       <updated>1759308223929</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="inicio de vite con npm Nodejs">
+      <option name="closed" value="true" />
+      <created>1759477834937</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1759477834937</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -120,6 +156,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="ejemplos clase cliente" />
-    <option name="LAST_COMMIT_MESSAGE" value="ejemplos clase cliente" />
+    <MESSAGE value="inicio de vite con npm Nodejs" />
+    <option name="LAST_COMMIT_MESSAGE" value="inicio de vite con npm Nodejs" />
   </component>
 </project>
